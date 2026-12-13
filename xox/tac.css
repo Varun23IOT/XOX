@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+/* MAIN CARD */
+.container {
+    width: 420px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* MODE BUTTONS */
+.mode {
+    display: flex;
+    background: #e5e7eb;
+    padding: 6px;
+    border-radius: 12px;
+    gap: 6px;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.menu button,
+.mode button {
+    flex: 5;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s;
+    background: #2563eb;
+    color: white;
+}
+
+.menu button:hover,
+.mode button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.mode button:active {
+    transform: scale(0.97);
+}
+
+/* ACTIVE LOOK */
+.mode button.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* RESTART BUTTON */
+.restart {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 12px;
+    background: #10b981;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.restart:hover {
+    background: #059669;
+    transform: translateY(-2px);
+}
+
+/* STATUS TEXT */
+#status {
+    margin: 10px 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #374151;
+}
+
+/* SCOREBOARD */
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    background: #f3f4f6;
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* BOARD */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    justify-content: center;
+}
+
+/* CELLS */
+.cell {
+    background: #e5e7eb;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    user-select: none;
+}
+
+.cell:hover {
+    background: #d1d5db;
+    transform: scale(1.05);
+}
+
+/* X and O colors */
+.cell.x {
+    color: #2563eb;
+}
+
+.cell.o {
+    color: #ef4444;
+}
+
+/* RESTART BUTTON */
+.restart {
+    margin-top: 18px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #10b981;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.restart:hover {
+    background: #059669;
+    transform: translateY(-2px);
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+    .container {
+        width: 95%;
+    }
+
+    .board {
+        grid-template-columns: repeat(3, 85px);
+        grid-template-rows: repeat(3, 85px);
+    }
+
+    .cell {
+        font-size: 40px;
+    }
+}
